@@ -98,7 +98,7 @@ export default function Academics() {
           <div className="p-16 lg:p-24 flex flex-col justify-center text-white">
             <h2 className="text-5xl font-black mb-8 leading-[1]">World-Class <br/> Platforms.</h2>
             <p className="text-brand-indigo-50/70 mb-12 text-xl font-medium leading-relaxed">
-              Education at St. Andrew's is supported by modern infrastructure designed to inspire creativity and facilitate inquiry.
+              Education at St Francis Primary And Junior Secondary School is supported by modern infrastructure designed to inspire creativity and facilitate inquiry.
             </p>
             <div className="grid grid-cols-2 gap-10">
               <div className="flex gap-4 items-center">

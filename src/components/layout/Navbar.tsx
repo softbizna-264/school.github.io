@@ -38,14 +38,14 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3">
           <div className="w-10 h-10 bg-brand-indigo rounded-xl flex items-center justify-center text-white font-black text-xl shadow-lg">
-            S
+            SF
           </div>
           <div className="leading-tight">
             <span className={cn(
               "block text-2xl font-black tracking-tight",
               scrolled ? "text-slate-900" : "text-white"
             )}>
-              ST. ANDREW'S <span className="text-brand-indigo underline decoration-brand-amber underline-offset-4">ACADEMY</span>
+              ST. FRANCIS <span className="text-brand-indigo underline decoration-brand-amber underline-offset-4">SCHOOL</span>
             </span>
           </div>
         </Link>

@@ -102,7 +102,7 @@ export default function Home() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-7xl font-black mb-8 leading-[1]">
-              Start Your Journey <br className="hidden md:block" /> with St. Andrew's.
+              Start Your Journey <br className="hidden md:block" /> with St. Francis.
             </h2>
             <p className="text-brand-indigo-50/80 mb-12 max-w-2xl mx-auto text-xl font-medium leading-relaxed">
               Join a vibrant community dedicated to excellence. Our 2026/27 admissions are now open for all programs.

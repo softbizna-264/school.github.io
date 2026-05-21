@@ -44,7 +44,7 @@ export default function Features() {
   return (
     <section className="py-24 bg-brand-slate-50">
       <div className="max-w-7xl mx-auto px-10 text-center mb-16">
-        <h2 className="text-sm uppercase tracking-[0.4em] font-black text-brand-indigo mb-4 text-center">WHY ST. ANDREW'S</h2>
+        <h2 className="text-sm uppercase tracking-[0.4em] font-black text-brand-indigo mb-4 text-center">WHY ST. FRANCIS</h2>
         <h3 className="text-5xl md:text-6xl font-black text-slate-900 mb-6">Nurturing Human Potential</h3>
         <p className="text-slate-500 max-w-2xl mx-auto text-xl font-medium leading-relaxed opacity-80">
           We provide a comprehensive educational experience that balances academic rigor with personal growth and creative exploration.

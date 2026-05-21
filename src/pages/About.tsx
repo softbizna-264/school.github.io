@@ -33,7 +33,7 @@ export default function About() {
             <h2 className="text-5xl font-black text-slate-900 mb-10 leading-[1.1]">Building a Legacy of Discovery.</h2>
             <div className="space-y-8 text-slate-500 font-medium text-lg leading-relaxed">
               <p>
-                Founded in 1984, St. Andrew's Academy was established with a mission to ignite curiosity and foster discovery in every student.
+                Founded in 1984, St Francis Primary And Junior Secondary School was established with a mission to ignite curiosity and foster discovery in every student.
               </p>
               <p>
                 Over the years, we have expanded our campus and adopted the most advanced educational frameworks, becoming a beacon of quality in the academic landscape.

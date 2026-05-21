@@ -70,7 +70,7 @@ export default function Events() {
             </div>
             <h1 className="text-5xl md:text-8xl font-black text-brand-slate-900 mb-8 leading-[0.9]">Experience <br/> <span className="text-white">Our Spirit.</span></h1>
             <p className="text-xl text-brand-slate-700 max-w-2xl font-medium leading-relaxed">
-              From athletic championships to artistic showcases, stay up to date with the vibrant life at St. Andrew's Academy.
+              From athletics to academic showcases, stay up to date with the vibrant life at St Francis Primary And Junior Secondary School.
             </p>
           </motion.div>
         </div>

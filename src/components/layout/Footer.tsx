@@ -9,11 +9,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-10 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
         <div className="space-y-6">
           <Link to="/" className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-brand-indigo rounded-lg flex items-center justify-center text-white font-black">S</div>
-            <span className="text-xl font-black tracking-tight text-white">ST. ANDREW'S</span>
+            <div className="w-8 h-8 bg-brand-indigo rounded-lg flex items-center justify-center text-white font-black">SF</div>
+            <span className="text-xl font-black tracking-tight text-white">ST. FRANCIS</span>
           </Link>
           <p className="text-slate-400 text-sm font-medium leading-relaxed opacity-80">
-            Nurturing excellence through innovative learning and global citizenship. Since 1984, we have been shaping the leaders of tomorrow.
+            Nurturing excellence through innovative learning and community commitment. Since 1984, we have been shaping the leaders of tomorrow.
           </p>
         </div>
 
@@ -50,14 +50,14 @@ export default function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Mail size={18} className="shrink-0 text-brand-indigo" />
-              <span>hello@standrews academy.com</span>
+              <span>hello@stfrancis.edu</span>
             </li>
           </ul>
         </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-10 pt-10 border-t border-white/5 flex flex-col md:row items-center justify-between gap-4 text-slate-500 text-[10px] uppercase tracking-[0.2em] font-black">
-        <p>© {currentYear} St. Andrew's Academy Academy • ALL RIGHTS RESERVED.</p>
+        <p>© {currentYear} St Francis Primary And Junior Secondary School • ALL RIGHTS RESERVED.</p>
         <div className="flex gap-6">
           <Link to="#" className="hover:text-white">Privacy Policy</Link>
           <Link to="#" className="hover:text-white">Careers</Link>

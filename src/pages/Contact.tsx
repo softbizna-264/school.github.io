@@ -38,7 +38,7 @@ export default function Contact() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
               {[
                 { icon: Phone, title: "Academy Office", contact: "+1 (555) 0123-SCHOOL" },
-                { icon: Mail, title: "Admissions Hub", contact: "apply@standrews.com" },
+                { icon: Mail, title: "Admissions Hub", contact: "apply@stfrancis.edu" },
                 { icon: Clock, title: "Visiting Window", contact: "Mon - Fri, 8AM - 4PM" },
                 { icon: MapPin, title: "Our Campus", contact: "Education Ln, Boston MA" },
               ].map((item, i) => (
